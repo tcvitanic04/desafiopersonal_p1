@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portafolio</title>
+
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="script.js"></script>
+
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <section id="intro" class="screen active">
+    <div class="hello-container">
+      <p class="hello-text hello">Hello.</p>
+      <p class="hello-text hola hidden">Hola.</p>
+      <p class="continue hidden">presiona para continuar</p>
+    </div>
+  </section>
+
+  <section id="menu" class="screen">
+    <div class="menu-container">
+      <div class="logo">LOGO</div>
+      <div class="links">
+        <button class="nav-btn" data-target="trabajos">trabajos</button>
+        <button class="nav-btn" data-target="about">about</button>
+        <button class="nav-btn" data-target="contacto">contacto</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="trabajos" class="screen">
+    <header class="subnav">
+      <button class="back-btn" data-target="menu">&lt; volver</button>
+      <nav>
+        <a href="#" data-target="trabajos" class="active">trabajos</a>
+        <a href="#" data-target="about">about</a>
+        <a href="#" data-target="contacto">contacto</a>
+      </nav>
+    </header>
+    <div class="content">
+      <div class="placeholder"></div>
+      <div class="placeholder"></div>
+      <div class="placeholder"></div>
+      <button class="back-bottom" data-target="menu">volver</button>
+    </div>
+  </section>
+
+  <section id="about" class="screen">
+    <header class="subnav">
+      <button class="back-btn" data-target="menu">&lt; volver</button>
+      <nav>
+        <a href="#" data-target="trabajos">trabajos</a>
+        <a href="#" data-target="about" class="active">about</a>
+        <a href="#" data-target="contacto">contacto</a>
+      </nav>
+    </header>
+    <div class="content">
+      <div class="placeholder large"></div>
+      <div class="placeholder"></div>
+      <button class="back-bottom" data-target="menu">volver</button>
+    </div>
+  </section>
+
+  <!-- Pantalla 5: CONTACTO -->
+  <section id="contacto" class="screen">
+    <header class="subnav">
+      <button class="back-btn" data-target="menu">&lt; volver</button>
+      <nav>
+        <a href="#" data-target="trabajos">trabajos</a>
+        <a href="#" data-target="about">about</a>
+        <a href="#" data-target="contacto" class="active">contacto</a>
+      </nav>
+    </header>
+    <div class="content">
+      <div class="placeholder medium"></div>
+      <p class="contact-text">tomislav.cvitanic@uc.cl</p>
+      <button class="back-bottom" data-target="menu">volver</button>
+    </div>
+  </section>
+</body>
+</html>
